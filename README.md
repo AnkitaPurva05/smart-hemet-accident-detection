@@ -46,17 +46,6 @@ The helmet integrates sensors and communication modules to:
 4. Retrieves GPS coordinates
 5. Sends SMS alert with location link
 
-## Project Structure
-smart-helmet-system/
-├── code/
-│   └── main.ino
-├── circuit/
-│   └── diagram.png
-├── docs/
-│   └── report.pdf
-├── demo/
-│   └── video.mp4
-└── README.md
 
 ## Current Status
 Initial setup completed. Core modules under development.
